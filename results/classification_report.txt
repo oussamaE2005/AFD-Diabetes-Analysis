@@ -1,0 +1,9 @@
+               precision    recall  f1-score   support
+
+       Faible       0.70      0.76      0.73        37
+Intermediaire       0.42      0.41      0.41        37
+       Elevee       0.69      0.65      0.67        37
+
+     accuracy                           0.60       111
+    macro avg       0.60      0.60      0.60       111
+ weighted avg       0.60      0.60      0.60       111

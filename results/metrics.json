@@ -1,0 +1,60 @@
+{
+  "dataset": "sklearn.datasets.load_diabetes(scaled=False)",
+  "observations": 442,
+  "variables": [
+    "age",
+    "sex",
+    "bmi",
+    "bp",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+  ],
+  "seuils_terciles": [
+    100.0,
+    184.0
+  ],
+  "effectifs_classes": {
+    "0": 148,
+    "1": 147,
+    "2": 147
+  },
+  "train": 331,
+  "test": 111,
+  "accuracy": 0.6036036036036037,
+  "balanced_accuracy": 0.6036036036036037,
+  "f1_macro": 0.6016327660163276,
+  "lda_explained_variance_ratio": [
+    0.9537429068848532,
+    0.04625709311514685
+  ],
+  "cv_balanced_accuracy": [
+    0.6183908045977011,
+    0.5172413793103449,
+    0.5333333333333333,
+    0.5888888888888889,
+    0.6122605363984673
+  ],
+  "cv_mean": 0.5740229885057471,
+  "cv_std": 0.04130716002992302,
+  "confusion_matrix": [
+    [
+      28,
+      8,
+      1
+    ],
+    [
+      12,
+      15,
+      10
+    ],
+    [
+      0,
+      13,
+      24
+    ]
+  ]
+}
